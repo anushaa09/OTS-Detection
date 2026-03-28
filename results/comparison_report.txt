@@ -1,0 +1,18 @@
+
+╔══════════════════════════════════════════════════════════╗
+║         OTS DETECTION — COMPARATIVE EVALUATION           ║
+╚══════════════════════════════════════════════════════════╝
+
+Metric                 Rule-Based (ACWR>1.5)    AI System (XGBoost)
+-----------------------------------------------------------------
+F1 Score               0.0                      0.9941
+Precision              0.0                      0.9882
+Recall                 0.0                      1.0
+ROC-AUC                N/A                      1.0
+Avg detection lead     0.0 days                   0.6 days
+Personalised baseline  No                       Yes
+Multi-feature fusion   No                       Yes
+-----------------------------------------------------------------
+
+Conclusion: AI system detects OTS ~0.6 days earlier
+with higher F1 and fewer false positives.

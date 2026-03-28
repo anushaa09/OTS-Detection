@@ -1,0 +1,16 @@
+OTS DETECTION SYSTEM — MODEL EVALUATION
+=============================================
+
+              precision    recall  f1-score   support
+
+      Normal       0.99      0.99      0.99      8740
+         OTS       0.90      0.95      0.93      1260
+
+    accuracy                           0.98     10000
+   macro avg       0.95      0.97      0.96     10000
+weighted avg       0.98      0.98      0.98     10000
+
+ROC-AUC : 0.9975
+F1      : 0.9277
+Precision: 0.9043
+Recall  : 0.9524
